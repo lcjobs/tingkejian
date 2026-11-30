@@ -14,7 +14,6 @@
 | --- | --- |
 | [Portable.zip · 便携版](https://github.com/lcjobs/tingkejian/releases/download/v0.0.1/TingkeJian-V0.0.1-Windows-x64-Portable.zip) | 全部解压到有写入权限的文件夹，双击其中的 **听课笺.exe** |
 | [Setup.exe · 安装版](https://github.com/lcjobs/tingkejian/releases/download/v0.0.1/TingkeJian-V0.0.1-Windows-x64-Setup.exe) | 选择空文件夹安装，可创建桌面快捷方式 |
-| [SHA256SUMS.txt](https://github.com/lcjobs/tingkejian/releases/download/v0.0.1/SHA256SUMS.txt) | 核对下载文件的 SHA-256 校验值 |
 
 请从 Release 下载完整安装包。仓库的 **Code → Download ZIP** 是文档归档，不包含可运行程序。
 
