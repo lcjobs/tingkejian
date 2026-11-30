@@ -1,0 +1,27 @@
+听课笺 V0.0.1 · 第三方组件与模型
+
+本软件使用下列第三方组件；各组件权利归原作者所有，适用各自许可。
+完整许可证位于本 licenses 文件夹。未对上游模型作训练或微调。
+
+模型：SenseVoice Small INT8 / Alibaba Group, FunAudioLLM, FunASR
+https://github.com/QwenAudio/SenseVoice
+https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE
+模型许可：FunASR Model Open Source License Agreement 1.1，随包保留原文。
+转换：csukuangfj / sherpa-onnx，2024-07-17 ONNX INT8。
+https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+模型 SHA256：c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51
+
+sherpa-onnx / sherpa-onnx-core 2.0.3 — Apache-2.0
+The sherpa-onnx development team; https://github.com/k2-fsa/sherpa-onnx
+本版采用 2.x（上游已移除 espeak-ng / piper-phonemize）。
+
+ONNX Runtime 1.28.2 — MIT，Microsoft Corporation。
+上游许可与第三方声明随包附带；声明来自 ONNX Runtime 1.28.0 Windows wheel。
+https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.28.2
+
+NumPy 2.5.5 — BSD-3-Clause 及其所附依赖许可，详见 numpy/LICENSE.txt。
+Python 3.13.2 — Python Software Foundation License 及其所附组件许可。
+PyInstaller 6.22.3 — GPL-2.0-or-later with bootloader exception / Apache-2.0。
+安装器另含 Python 自带 Tcl/Tk（BSD 风格许可）。
+
+这些项目与作者未为本产品背书。语音识别可能出现错漏，请保留录音并校对。

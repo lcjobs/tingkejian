@@ -1,0 +1,14 @@
+# The repository contains public distribution documents and licenses.
+data/
+记录/
+.venv/
+__pycache__/
+*.log
+*.webm
+*.wav
+*.exe
+*.zip
+service.json
+session.json
+.env
+.env.*
